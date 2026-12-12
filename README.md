@@ -2,7 +2,7 @@
 
 # VapiCore Wiki
 
-[![Wiki · DE EN FR ES](https://img.shields.io/badge/Wiki-DE%20EN%20FR%20ES-137568?style=flat)](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Home#languages) [![GitHub · VapiCore](https://img.shields.io/badge/GitHub-VapiCore-3e6299?style=flat)](https://github.com/xXSunfaceXx/VapiCore) [![GitLab · VapiCore](https://img.shields.io/badge/GitLab-VapiCore-a84d2d?style=flat)](https://gitlab.com/xXSunfaceXx/VapiCore) [![Feedback · Issues](https://img.shields.io/badge/Feedback-Issues-724992?style=flat)](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues) [![License · AGPL v3+](https://img.shields.io/badge/License-AGPL%20v3%2B-876319?style=flat)](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Licenses)
+[![Wiki · DE EN FR ES](https://img.shields.io/badge/Wiki-DE%20EN%20FR%20ES-137568?style=flat)](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Home#languages) [![GitHub · VapiCore](https://img.shields.io/badge/GitHub-VapiCore-3e6299?style=flat)](https://github.com/xXSunfaceXx/VapiCore) [![GitLab · VapiCore](https://img.shields.io/badge/GitLab-VapiCore-a84d2d?style=flat)](https://gitlab.com/xXSunfaceXx/VapiCore) [![Feedback · Issues](https://img.shields.io/badge/Feedback-Issues-724992?style=flat)](#issues) [![License · AGPL v3+](https://img.shields.io/badge/License-AGPL%20v3%2B-876319?style=flat)](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Licenses)
 
 VapiCore hilft dir, eigene Liquidrezepte zu entwickeln, Aromen und Gebinde im Blick zu behalten und die Kosten einer Mischung nachzuvollziehen. Hier findest du das Handbuch und Hilfe zur Installation auf deinem Rechner.
 
@@ -29,4 +29,8 @@ VapiCore is a DIY mixing suite for recipes, flavour stock and mixing costs. Choo
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/backup.png" width="24" height="24" alt=""> **Daten & Hilfe** · [Sicherung öffnen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Sicherungen-Wiederherstellung#create) · [Schlüssel prüfen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Fehlerdiagnose#hardware) · [Fehler melden](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Fehlerdiagnose#report)
 
-**Projekt** · [GitHub-Hauptrepo](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore) · [Fehler melden](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
+**Projekt** · [GitHub-Hauptrepo](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore)
+
+<a name="issues"></a>
+
+**Fehler melden · Report an issue** · [GitHub Issues](https://github.com/xXSunfaceXx/VapiCore/issues) · [GitLab Issues](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
