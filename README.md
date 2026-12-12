@@ -30,5 +30,3 @@ VapiCore is a DIY mixing suite for recipes, flavour stock and mixing costs. Choo
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/backup.png" width="24" height="24" alt=""> **Daten & Hilfe** · [Sicherung öffnen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Sicherungen-Wiederherstellung#create) · [Schlüssel prüfen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Fehlerdiagnose#hardware) · [Fehler melden](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Fehlerdiagnose#report)
 
 **Projekt** · [GitHub-Hauptrepo](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore) · [Fehler melden](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
-
-GitHub zeigt für das Hauptrepo ohne Freigabe eine 404-Seite, solange es privat ist. Das Wiki und die GitLab-Issues sind öffentlich.
